@@ -1,7 +1,7 @@
 # ✈️ City Flight — Vibe Coding Game
 
 <p align="center">
-  <img src="docs/banner.png" alt="City Flight — Neon Skyline Adventure" width="100%">
+  <img src="docs/banner1.png" alt="City Flight — Neon Skyline Adventure" width="100%">
 </p>
 
 <h3 align="center">Fly • Fight • Explore</h3>
