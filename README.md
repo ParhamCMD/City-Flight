@@ -27,6 +27,9 @@ Take control of a fighter aircraft, explore a procedurally arranged neon city, c
 
 Whether you prefer peaceful free flight or intense aerial combat, the sky is yours to explore.
 
+## Test it NOW !!!
+https://parhamcmd.github.io/City-Flight/
+
 ## ✨ Features
 
 ### 🛩️ Flight & Environment
